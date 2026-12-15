@@ -1,0 +1,21 @@
+2026-12-15 18:43:40,583 - Sample 1 | CPU: 16.6% | Memory: 76.2% | Disk: 76.5% | Sent: 411064717 bytes | Recv: 5296526897 bytes
+2026-12-15 18:43:40,583 - Top 5 processes:
+2026-12-15 18:43:40,583 - PID: 21408 | Name: msedgewebview2.exe | Memory: 4.40%
+2026-12-15 18:43:40,583 - PID: 7028 | Name: Code.exe | Memory: 4.08%
+2026-12-15 18:43:40,583 - PID: 17420 | Name: chrome.exe | Memory: 3.67%
+2026-12-15 18:43:40,583 - PID: 3736 | Name: MemCompression | Memory: 2.82%
+2026-12-15 18:43:40,583 - PID: 3336 | Name: WINWORD.EXE | Memory: 2.37%
+2026-12-15 18:43:52,447 - Sample 2 | CPU: 11.2% | Memory: 75.6% | Disk: 76.5% | Sent: 411131444 bytes | Recv: 5296780467 bytes
+2026-12-15 18:43:52,447 - Top 5 processes:
+2026-12-15 18:43:52,454 - PID: 21408 | Name: msedgewebview2.exe | Memory: 4.41%
+2026-12-15 18:43:52,454 - PID: 7028 | Name: Code.exe | Memory: 4.18%
+2026-12-15 18:43:52,454 - PID: 17420 | Name: chrome.exe | Memory: 3.24%
+2026-12-15 18:43:52,454 - PID: 3736 | Name: MemCompression | Memory: 2.82%
+2026-12-15 18:43:52,454 - PID: 3336 | Name: WINWORD.EXE | Memory: 2.34%
+2026-12-15 18:44:04,198 - Sample 3 | CPU: 4.9% | Memory: 77.0% | Disk: 76.5% | Sent: 411150369 bytes | Recv: 5296869077 bytes
+2026-12-15 18:44:04,198 - Top 5 processes:
+2026-12-15 18:44:04,198 - PID: 21408 | Name: msedgewebview2.exe | Memory: 4.40%
+2026-12-15 18:44:04,198 - PID: 7028 | Name: Code.exe | Memory: 4.18%
+2026-12-15 18:44:04,198 - PID: 17420 | Name: chrome.exe | Memory: 3.24%
+2026-12-15 18:44:04,198 - PID: 3736 | Name: MemCompression | Memory: 2.82%
+2026-12-15 18:44:04,198 - PID: 3336 | Name: WINWORD.EXE | Memory: 2.34%
